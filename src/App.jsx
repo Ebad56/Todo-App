@@ -13,13 +13,13 @@ import Footer from "./Components/Footer";
 import Contact from "./Components/Contact";
 
 
-import { createBrowserRouter,RouterProvider} from "react-router-dom";
+import { createHashRouter,RouterProvider} from "react-router-dom";
 import Home from "./Components/home";
 
 
 function App() {
 
-   const router = createBrowserRouter([
+   const router = createHashRouter([
      {
       path: "/",  
       element: <> <Navbar/> <Home/> </>,
